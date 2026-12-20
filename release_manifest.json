@@ -1,0 +1,17 @@
+{
+    "version": "v1.0",
+    "date": "2026-12-20",
+    "game": "Aikatsu! My No.1 Stage! (Japan) / 0004000000169D00 / CTR-P-AK4J / 3DS (.3ds, decrypted)",
+    "asset": "AikatsuMyNo1Stage_3DS_KO_v1.0.xdelta",
+    "asset_size": 21855012,
+    "asset_sha256": "a29f13bfd0c4c6154c86a3526413ff9d00c51359892023f080743ebb31ba840e",
+    "xdelta_options": "xdelta3 -e -0 -f",
+    "source_size": 536870912,
+    "source_md5": "06bab47002d45e71f9694d7a3ae83027",
+    "source_sha1": "8372416f0fe0743f4da425ff2b900c5b025ee771",
+    "source_sha256": "69c4485cfc2ff798d9d6e70363085c3e80dc86390b418ceb552a5db9a2c119a6",
+    "output_size": 536870912,
+    "output_md5": "a606cacfb5d3efa91d88e1eb3d051440",
+    "output_sha1": "2c63aff850349a8c114794dec3e1c4d1862fb83d",
+    "output_sha256": "1572f48d44d032ff2506ce120a9eb6eca8ebd64a82935949fbe6d921990fdfed"
+}
